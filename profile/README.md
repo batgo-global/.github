@@ -87,6 +87,7 @@ Financial technology solutions focus on software engineering, not investment adv
 
 - **Website:** [batgo.ai](https://batgo.ai/)
 - **Services:** [Explore BatGo Services](https://batgo.ai/services)
+- **YouTube:** [BatGo Official Channel](https://www.youtube.com/@BatGoAI)
 - **Business Inquiries:** [Contact BatGo on Telegram](https://t.me/batgobot)
 - **Email:** business@batgo.ai
 - **Location:** Hong Kong
