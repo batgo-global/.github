@@ -1,98 +1,124 @@
 
 # BatGo
 
-**Enterprise Technology & Global Business Expansion**
+简体中文 | [English](https://github.com/batgo-global/.github/blob/main/profile/README.en.md)
 
-*Build. Verify. Launch. Acquire. Expand.*
+**企业技术解决方案与全球业务拓展服务商**
 
-BatGo (BatGo Ltd.) is an enterprise technology delivery and global business expansion company founded in 2024 and headquartered in Hong Kong.
+*产品开发 · 安全验证 · 应用上架 · 海外获客 · 全球传播*
 
-We help businesses build, secure, launch and scale digital products across international markets.
+BatGo（BatGo Ltd.）成立于2024年，总部位于中国香港，是一家面向全球市场的企业技术服务与业务拓展公司。
 
-[Official Website](https://batgo.ai/) · [Services](https://batgo.ai/services) · [Contact on Telegram](https://t.me/batgobot)
+我们为企业提供从软件系统搭建、人工智能应用开发、网络安全验证，到应用商店上架、海外广告投放及全球品牌传播的一站式技术与出海服务。
 
----
-
-## What We Do
-
-- **Custom Software Development** — Web, mobile and enterprise applications, API integration and system modernization.
-- **Enterprise AI Engineering** — AI agents, intelligent customer support and business automation.
-- **Load Testing & DDoS Protection Validation** — Authorized performance testing and infrastructure resilience assessment.
-- **Cybersecurity Assessment** — Authorized penetration testing and security validation.
-- **App Store Publishing Support** — App Store and Google Play submission preparation.
-- **Digital Advertising & Optimization** — International customer acquisition and campaign measurement.
-- **Global Press Release Distribution** — Multilingual brand communications and international media distribution.
-- **Global Game Distribution** — Localization, publishing support, player support and international user acquisition.
+[官方网站](https://batgo.ai/) · [企业服务](https://batgo.ai/services) · [Telegram 商务咨询](https://t.me/batgobot)
 
 ---
 
-## Core Solutions
+## 核心业务与服务
 
-| Product | Focus |
+- **定制软件开发与系统搭建** — Web应用、移动应用、企业管理系统、API接口集成及现有系统升级。
+- **企业AI工程与智能体开发** — AI智能体、AI智能客服及企业业务流程自动化。
+- **压力测试与DDoS防护验证** — 在获得书面授权的前提下，开展系统性能测试及基础设施韧性评估。
+- **网络安全评估与渗透测试** — 授权渗透测试、安全风险评估及安全验证。
+- **应用商店上架与发布支持** — App Store、Google Play应用提交及发布准备。
+- **海外广告投放与优化** — 国际市场用户获取、广告运营及转化效果分析。
+- **全球新闻稿分发** — 多语言品牌传播、企业新闻稿及国际媒体分发。
+- **游戏全球发行** — 游戏本地化、发行支持、玩家服务及海外用户获取。
+
+---
+
+## 核心产品与解决方案
+
+| 产品与解决方案 | 主要应用方向 |
 |---|---|
-| AI Customer Support System | Intelligent multilingual customer service |
-| AI Translation System | Cross-border communication |
-| AI Industry Application Solutions | Industry-specific AI applications |
-| Real-Time Analytics & Counting System | Event collection and business intelligence |
-| Stock Market Software | Financial technology infrastructure |
-| Cryptocurrency Trading System | Digital asset transaction infrastructure |
+| AI智能客服系统 | 企业智能客服、多语言客户沟通 |
+| AI智能翻译系统 | 实时翻译、跨语言及跨境业务沟通 |
+| AI行业应用解决方案 | 面向不同行业的人工智能应用 |
+| 实时数据分析与计数系统 | 实时数据采集、业务统计及商业分析 |
+| 股票业务软件系统 | 金融科技软件与业务系统搭建 |
+| 数字资产交易系统 | 数字资产交易相关软件基础设施 |
 
 ---
 
-## Enterprise AI & Deployment
+## 企业AI与私有化部署
 
-BatGo supports different enterprise AI deployment requirements:
+BatGo根据企业的业务需求、数据安全要求及基础设施条件，提供不同的AI部署方案：
 
-- Managed enterprise model APIs
-- Private cloud and customer-controlled VPC environments
-- On-premises GPU infrastructure with open-weight models
+- 企业级模型API托管接入
+- 企业私有云及专属VPC环境部署
+- 基于开放权重模型的本地GPU部署
 
-Depending on project requirements, implementations can include role-based access control (RBAC), retrieval-augmented generation (RAG), human approval workflows and tamper-evident audit logs.
+根据具体项目需求，系统可结合：
+
+- 基于角色的访问控制（RBAC）
+- 检索增强生成（RAG）
+- 人工审批与审核流程
+- 防篡改可验证审计日志
+
+具体功能、部署架构及交付范围以双方确认的项目方案为准。
 
 ---
 
-## Public Technical Resources
+## 企业全球化服务流程
 
-> Coming soon — practical engineering resources for developers, product teams and enterprise technology decision-makers.
+| 阶段 | 服务方向 |
+|---|---|
+| 01 产品开发 | 软件开发、系统搭建及AI应用 |
+| 02 安全验证 | 压力测试、DDoS防护验证及网络安全评估 |
+| 03 应用发布 | App Store及Google Play上架支持 |
+| 04 海外获客 | 海外广告投放、转化追踪及营销优化 |
+| 05 全球传播 | 多语言新闻稿分发及品牌传播 |
 
-| Planned Resource | Purpose | Status |
+企业可根据实际业务需求，选择单项服务或多个阶段的组合服务。
+
+---
+
+## 公开技术资源
+
+BatGo计划为开发者、产品团队及企业技术决策者提供实用的技术资料、项目模板与检查清单。
+
+| 技术资源 | 主要用途 | 状态 |
 |---|---|---|
-| Software Development Requirements Template | Define project scope and technical requirements | Planned |
-| Enterprise AI Deployment Checklist | Evaluate infrastructure and deployment readiness | Planned |
-| AI Agent Security Checklist | Review data access and governance requirements | Planned |
-| App Store Submission Checklist | Prepare applications for store review | Planned |
-| Authorized Load Testing Checklist | Establish testing scope and readiness | Planned |
-| Software Project Acceptance Checklist | Verify deliverables and handover requirements | Planned |
-| Global Game Launch Playbook | Coordinate technical and international launch preparation | Planned |
+| 软件开发需求模板 | 明确项目范围与技术需求 | 计划发布 |
+| 企业AI部署检查清单 | 评估基础设施及部署准备情况 | 计划发布 |
+| AI智能体安全检查清单 | 检查数据访问权限与治理要求 | 计划发布 |
+| 应用商店上架检查清单 | 协助完成应用提交前的准备工作 | 计划发布 |
+| 授权压力测试检查清单 | 明确测试范围及测试准备要求 | 计划发布 |
+| 软件项目验收检查清单 | 核查项目交付成果与移交要求 | 计划发布 |
+| 游戏全球发行指南 | 协调游戏技术准备及国际市场发行 | 计划发布 |
 
-Resources will be linked here as they become available.
-
----
-
-## Engineering Principles
-
-- Clear project scope and milestone-based delivery
-- Maintainable and verifiable technology solutions
-- Transparent responsibilities and deliverables
-- Appropriate security authorization and data governance
-- Long-term engineering and business collaboration
-
-Security testing requires written authorization. Application store approvals, independent media coverage and advertising outcomes remain subject to third-party decisions and market conditions.
-
-Financial technology solutions focus on software engineering, not investment advice.
+相关技术资源将在正式发布后更新至本页面。
 
 ---
 
-## Connect with BatGo
+## 工程交付与服务原则
 
-- **Website:** [batgo.ai](https://batgo.ai/)
-- **Services:** [Explore BatGo Services](https://batgo.ai/services)
-- **YouTube:** [BatGo Official Channel](https://www.youtube.com/@BatGoAI)
-- **Business Inquiries:** [Contact BatGo on Telegram](https://t.me/batgobot)
-- **Email:** business@batgo.ai
-- **Location:** Hong Kong
-- **GitHub:** [batgo-global](https://github.com/batgo-global)
+- 明确项目范围，按照阶段里程碑进行交付。
+- 注重技术方案的可维护性与可验证性。
+- 明确项目责任、交付成果及验收标准。
+- 重视安全授权、数据保护与权限管理。
+- 建立长期的技术服务与业务合作关系。
+
+所有网络安全测试及压力测试均须获得事先书面授权。
+
+应用商店审核结果、独立媒体报道及广告投放效果受第三方平台政策、审核决定及市场环境影响。
+
+金融科技相关解决方案仅涉及软件工程与系统集成，不提供投资建议。
 
 ---
 
-**BatGo — Enterprise Technology for Global Business Expansion.**
+## 联系 BatGo
+
+- **官方网站：** [https://batgo.ai/](https://batgo.ai/)
+- **企业服务：** [了解BatGo核心业务](https://batgo.ai/services)
+- **YouTube官方频道：** [BatGo AI](https://www.youtube.com/@BatGoAI)
+- **Telegram商务咨询：** [https://t.me/batgobot](https://t.me/batgobot)
+- **商务邮箱：** business@batgo.ai
+- **公司总部：** 中国香港
+- **成立时间：** 2024年
+- **GitHub组织：** [batgo-global](https://github.com/batgo-global)
+
+---
+
+**BatGo — 为企业提供面向全球市场的技术解决方案与出海服务。**
